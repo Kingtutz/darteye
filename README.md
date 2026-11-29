@@ -54,6 +54,8 @@ No build step and no dependencies: plain HTML, CSS and JavaScript. The scripts a
 | File | What's in it |
 |---|---|
 | `index.html` | Page layout: scoreboard, board, camera screen, dialogs |
+| `favicon.svg`, `favicon.ico`, `icons/` | App icon (the Bullseye C) for the browser tab and home screen |
+| `site.webmanifest` | App name and icons for *Add to Home Screen* |
 | `css/style.css` | All styling |
 | `js/util.js` | DOM helpers, saved settings |
 | `js/board.js` | Board geometry and scoring, the drawn board, calibration maths |
